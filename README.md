@@ -11,6 +11,8 @@ This version keeps the simple menu-driven design of the original project while
 adding the missing persistence operations, recursive processing, and safe input
 handling.
 
+**Printable report:** [`StudentCourseManagmentSystem_Report.odt`](StudentCourseManagmentSystem_Report.odt)
+
 ---
 
 ## 1. Introduction
